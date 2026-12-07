@@ -1,0 +1,337 @@
+
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólio Educacional | Teu Nome</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#003366,#0055aa);
+    color:white;
+    padding:120px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:1.2rem;
+    max-width:800px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    background:white;
+    color:#0055aa;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    z-index:100;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav ul li a{
+    display:block;
+    padding:20px;
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#0055aa;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:50px;
+    color:#003366;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:#0055aa;
+    margin-bottom:15px;
+}
+
+.timeline{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.timeline-item{
+    background:white;
+    padding:25px;
+    border-left:5px solid #0055aa;
+    border-radius:10px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.skill{
+    background:#0055aa;
+    color:white;
+    padding:12px 20px;
+    border-radius:30px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:15px 0;
+    font-size:1.1rem;
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Teu Nome</h1>
+    <p>
+        Licenciado em Estudos Europeus | Formador Profissional |
+        Especialista em Educação e Formação de Adultos
+    </p>
+
+    <a href="CV.pdf" class="btn">
+        Descarregar CV
+    </a>
+</header>
+
+<nav>
+<ul>
+<li><a href="#sobre">Sobre Mim</a></li>
+<li><a href="#formacao">Formação</a></li>
+<li><a href="#experiencia">Experiência</a></li>
+<li><a href="#projetos">Projetos</a></li>
+<li><a href="#competencias">Competências</a></li>
+<li><a href="#contactos">Contactos</a></li>
+</ul>
+</nav>
+
+<section id="sobre">
+<h2 class="section-title">Sobre Mim</h2>
+
+<div class="card">
+<p>
+Sou profissional na área da educação e formação, com experiência
+em cursos EFA, Qualifica, formação modular e desenvolvimento de
+competências pessoais e profissionais.
+
+Tenho interesse especial nas áreas das ciências sociais,
+estudos europeus, cidadania, empregabilidade e aprendizagem ao longo
+da vida.
+</p>
+</div>
+
+</section>
+
+<section id="formacao">
+<h2 class="section-title">Formação Académica</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Licenciatura</h3>
+<p>
+Licenciatura em Estudos Europeus
+</p>
+</div>
+
+<div class="card">
+<h3>Certificado de Competências Pedagógicas</h3>
+<p>
+CCP de Formador
+</p>
+</div>
+
+<div class="card">
+<h3>Formação Contínua</h3>
+<p>
+Participação em ações de formação relacionadas com educação,
+competências digitais e inclusão.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="experiencia">
+<h2 class="section-title">Experiência Profissional</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>Formador</h3>
+<p>
+Lecionação de UFCD em cursos EFA, Formação Modular
+e outros projetos educativos.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>Educação de Adultos</h3>
+<p>
+Acompanhamento e desenvolvimento de competências
+em percursos de qualificação.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>Projetos Educativos</h3>
+<p>
+Participação em iniciativas pedagógicas direcionadas para
+o desenvolvimento pessoal e profissional.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="projetos">
+<h2 class="section-title">Projetos Educativos</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Educação para a Cidadania</h3>
+<p>
+Atividades relacionadas com cidadania ativa,
+participação democrática e valores europeus.
+</p>
+</div>
+
+<div class="card">
+<h3>Empregabilidade</h3>
+<p>
+Workshops de procura ativa de emprego,
+currículo e preparação para entrevistas.
+</p>
+</div>
+
+<div class="card">
+<h3>Competências Digitais</h3>
+<p>
+Capacitação em Microsoft Office,
+Excel, Word e ferramentas digitais.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="competencias">
+<h2 class="section-title">Competências</h2>
+
+<div class="skills">
+<div class="skill">Formação de Adultos</div>
+<div class="skill">Educação</div>
+<div class="skill">UFCD</div>
+<div class="skill">Microsoft Excel</div>
+<div class="skill">Microsoft Word</div>
+<div class="skill">Comunicação</div>
+<div class="skill">Planeamento Pedagógico</div>
+<div class="skill">Gestão de Projetos</div>
+<div class="skill">Línguas</div>
+</div>
+
+</section>
+
+<section id="contactos">
+<h2 class="section-title">Contactos</h2>
+
+<div class="contact">
+<p>📧 teuemail@exemplo.com</p>
+<p>📱 +351 9XX XXX XXX</p>
+<p>💼 LinkedIn: linkedin.com/in/teunome</p>
+<p>📍 Braga, Portugal</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 | Teu Nome | Portfólio Profissional
+</footer>
+
+</body>
+</html>
